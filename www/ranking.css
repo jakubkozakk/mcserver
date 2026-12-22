@@ -1,0 +1,14 @@
+#ranking {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 15px 6px;
+    text-align: center;
+}
+.ranking-gracz { display: flex; flex-direction: column; align-items: center; gap: 6px; min-width: 0; }
+.miejsce-1 { grid-column: 2; grid-row: 1; color: gold; }
+.miejsce-2 { grid-column: 1; grid-row: 2; color: silver; }
+.miejsce-3 { grid-column: 3; grid-row: 2; color: #cd7f32; }
+.ranking-glowa { width: 50px; height: 50px; image-rendering: pixelated; }
+.miejsce-1 .ranking-glowa { width: 75px; height: 75px; }
+.ranking-nick { color: white; font-weight: bold; font-size: 13px; overflow-wrap: anywhere; max-width: 100%; }
+.ranking-balance { color: #82e6a1; font-weight: bold; font-size: 12px; overflow-wrap: anywhere; }

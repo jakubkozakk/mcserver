@@ -1,0 +1,295 @@
+<!doctype html>
+<html lang="pl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sklep z rangami | PL-Mountain.pl</title>
+  <style>
+    :root {
+      color-scheme: dark;
+      --background: #10140f;
+      --forest: #263f19;
+      --lime: #b9ee75;
+      --muted: #d1d9c9;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      color: #fff;
+      background: radial-gradient(
+        ellipse at top,
+        #273d1f,
+        var(--background) 65%
+      );
+      font-family: Arial, Helvetica, sans-serif;
+      line-height: 1.5;
+    }
+
+    a {
+      color: inherit;
+    }
+
+    a:focus-visible {
+      outline: 2px solid var(--lime);
+      outline-offset: 5px;
+    }
+
+    .top {
+      background: var(--forest);
+      border-bottom: 1px solid #537440;
+    }
+
+    .nav {
+      max-width: 1300px;
+      margin: auto;
+      padding: 20px 24px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px 24px;
+      font: bold 1rem "Courier New", monospace;
+    }
+
+    .nav a {
+      text-decoration: none;
+    }
+
+    .nav a:hover,
+    .brand {
+      color: var(--lime);
+    }
+
+    main {
+      max-width: 1300px;
+      margin: auto;
+      padding: 48px 24px 56px;
+    }
+
+    .intro {
+      text-align: center;
+      margin-bottom: 32px;
+    }
+
+    .eyebrow {
+      color: var(--lime);
+      font: bold .8rem "Courier New", monospace;
+      letter-spacing: .2em;
+    }
+
+    h1 {
+      font-size: clamp(2.25rem, 6vw, 4rem);
+      line-height: 1.08;
+      margin: 12px 0;
+    }
+
+    .intro p:last-child {
+      color: var(--muted);
+      margin: 0;
+    }
+
+    .ranks {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 20px;
+    }
+
+    .rank {
+      min-width: 0;
+      display: flex;
+      flex-direction: column;
+      background: #141b12;
+      border: 1px solid #36482d;
+      border-top: 4px solid var(--accent);
+      box-shadow: 0 6px 0 #090e07;
+    }
+
+    .rank-header {
+      padding: 20px;
+      background: #222f1d;
+    }
+
+    .rank h2 {
+      margin: 0 0 8px;
+      color: var(--accent);
+      font: bold clamp(1.6rem, 3vw, 2.2rem) "Courier New", monospace;
+      text-transform: uppercase;
+    }
+
+    .rank-header p {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 8px;
+      margin: 0;
+    }
+
+    code {
+      padding: 3px 7px;
+      background: #10140f;
+      color: var(--accent);
+    }
+
+    .rank-header span,
+    footer {
+      color: var(--muted);
+      font-size: .875rem;
+    }
+
+    .rank-image {
+      margin: 0 0 20px;
+    }
+
+    .rank-image img {
+      display: block;
+      width: 100%;
+      max-width: 100%;
+      height: auto;
+    }
+
+    .rank-purchase {
+      margin-top: auto;
+      padding: 0 20px 20px;
+    }
+
+    .buy {
+      display: block;
+      width: 100%;
+      padding: 12px;
+      border: 1px solid var(--accent);
+      background: var(--accent);
+      color: #10140f;
+      font: bold 1rem "Courier New", monospace;
+      text-align: center;
+      text-decoration: none;
+      transition: background .2s;
+    }
+
+    .buy:hover {
+      background: #e0f5c9;
+    }
+
+    footer {
+      text-align: center;
+      padding: 24px;
+      background: #151e12;
+    }
+
+    @media (max-width: 800px) {
+      main {
+        max-width: 560px;
+        padding: 32px 16px 40px;
+      }
+
+      .ranks {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header class="top">
+    <nav class="nav" aria-label="Menu główne">
+      <a class="brand" href="index.html">PL-MOUNTAIN.PL</a>
+      <a href="index.html">← Strona główna</a>
+    </nav>
+  </header>
+
+  <main>
+    <header class="intro">
+      <p class="eyebrow">PL-MOUNTAIN.PL</p>
+      <h1>Sklep z rangami</h1>
+      <p>Porównaj wyposażenie dostępne w zestawach VIP, SVIP i Sponsor.</p>
+    </header>
+
+    <section class="ranks" aria-label="Porównanie rang">
+      <article class="rank" style="--accent: #a4dc6f">
+        <header class="rank-header">
+          <h2>VIP</h2>
+          <p>
+            <code>/kit vip</code>
+            <span>co 24 godziny</span>
+          </p>
+        </header>
+
+        <div class="rank-image">
+          <img
+            src="vip.png"
+            alt="Zestaw VIP: diamentowa zbroja z Ochroną IV, Niezniszczalnością III i Cierniami II; diamentowy kilof i siekiera z Wydajnością IV, Fortuną III i Niezniszczalnością III; diamentowa łopata z Wydajnością IV i Niezniszczalnością III; diamentowy miecz z Ostrością IV, Niezniszczalnością III, Zaklętym ogniem II i Grabieżą III; 64 steki i 16 złotych jabłek."
+            width="1024"
+            height="1536"
+          >
+        </div>
+
+        <div class="rank-purchase">
+          <a
+            href="https://pl-mountain.tebex.store/"
+            class="buy"
+            aria-label="Kup rangę VIP w sklepie Tebex"
+          >Kup Rangę</a>
+        </div>
+      </article>
+
+      <article class="rank" style="--accent: #b9ee75">
+        <header class="rank-header">
+          <h2>SVIP</h2>
+          <p>
+            <code>/kit svip</code>
+            <span>co 24 godziny</span>
+          </p>
+        </header>
+
+        <div class="rank-image">
+          <img
+            src="svip.png"
+            alt="Zestaw SVIP: diamentowa zbroja z Ochroną V, Niezniszczalnością III i Cierniami II; diamentowy kilof i siekiera z Wydajnością VI, Fortuną III i Niezniszczalnością III; diamentowa łopata z Wydajnością V i Niezniszczalnością III; diamentowy miecz z Ostrością VI, Niezniszczalnością III, Zaklętym ogniem II i Grabieżą IV; 64 steki, 32 złote jabłka i 16 diamentów."
+            width="1024"
+            height="1536"
+          >
+        </div>
+
+        <div class="rank-purchase">
+          <a
+            href="https://pl-mountain.tebex.store/"
+            class="buy"
+            aria-label="Kup rangę SVIP w sklepie Tebex"
+          >Kup Rangę</a>
+        </div>
+      </article>
+
+      <article class="rank" style="--accent: #ead286">
+        <header class="rank-header">
+          <h2>Sponsor</h2>
+          <p>
+            <code>/kit sponsor</code>
+            <span>co 24 godziny</span>
+          </p>
+        </header>
+
+        <div class="rank-image">
+          <img
+            src="sponsor.png"
+            alt="Zestaw Sponsor: netherytowa zbroja z Ochroną X, Niezniszczalnością III i Cierniami V; netherytowy kilof z Wydajnością X, Fortuną VII i Niezniszczalnością V; netherytowa siekiera z Wydajnością X, Fortuną V, Niezniszczalnością III i Ostrością X; netherytowy miecz z Ostrością X, Zaklętym ogniem III, Grabieżą V i Niezniszczalnością V; 64 złote jabłka."
+            width="1024"
+            height="1536"
+          >
+        </div>
+
+        <div class="rank-purchase">
+          <a
+            href="https://pl-mountain.tebex.store/"
+            class="buy"
+            aria-label="Kup rangę Sponsor w sklepie Tebex"
+          >Kup Rangę</a>
+        </div>
+      </article>
+    </section>
+  </main>
+
+  <footer>PL-Mountain.pl · Nieoficjalny serwer Minecraft</footer>
+</body>
+</html>
