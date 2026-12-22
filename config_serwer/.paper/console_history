@@ -1,0 +1,150 @@
+1792505453645:stop
+1792505963699:op Kozakovvv
+1792505994036:op Kozakovv
+1792506468513:stop
+1792527561498:lp group default permission set protectionstones.create true
+1792527573935:lp group default permission set protectionstones.destroy true lp group default permission set protectionstones.get true lp group default permission set protectionstones.view true lp group default permission set protectionstones.info true lp group default permission set protectionstones.list true lp group default permission set protectionstones.members true lp group default permission set protectionstones.limit.2 true
+1792527606173:lp group default permission set protectionstones.get true
+1792527619172:lp group default permission set protectionstones.view true
+1792527624507:lp group default permission set protectionstones.info true
+1792527630858:lp group default permission set protectionstones.list true
+1792527643127:lp group default permission set protectionstones.members true
+1792527648976:lp group default permission set protectionstones.limit.2 true
+1792527653095:deop kozakovv
+1792527660062:deop Kozakovv
+1792527690066:lp group default permission set protectionstones.limit.3 true
+1792527704608:lp group default permission set protectionstones.destroy true
+1792527718752:gamemode survival Kozakovv
+1792527733346:heal Kozakovv
+1792527739625:god Kozakovv
+1792527752112:op Kozakovv
+1792527765759:fly Kozakovv
+1792528233249:lp group default permission set essentials.spawn true
+1792530519671:lp group default permission set betterrtp.use true
+1792530527639:lp group default permission set betterrtp.world.world true
+1792533342876:essentials reload
+1792622940920:stop
+1792767982769:god Kozakovv
+1792877981402:stop
+1792879894072:op Kozakovv
+1792879904137:kit sponsor Kozakovv
+1792880204267:stop
+1792880317170:kit sponsor Kozakovv
+1792880348222:stop
+1792880510285:kit sponsor Kozakovv
+1792880908707:stop
+1792927877245:elo
+1792927887004:���hej���
+1792927893096:/czesc
+1793296806062:stop
+1793585224280:deop Kozakovv
+1793585325198:lp group default permission set essentials.sethome true
+1793585333239:lp group default permission set essentials.home true
+1793585339269:lp group default permission set essentials.delhome true
+1793585345250:lp group default permission set essentials.warp true
+1793585352460:lp group default permission set essentials.warp.list true
+1793585359197:lp group default permission set essentials.kit true
+1793585377174:op Kozakovv
+1793585400561:lp group default permission set essentials.kits.tools true
+1793585402799:stop
+1793585563800:deop Kozakovv
+1793585630004:op Kozakovv
+1793616982186:/lp group default permission set essentials.kit true
+1793616991538:/lp group default permission set essentials.kits.start true
+1793616997184:/lp group default permission set essentials.kits.tools true
+1793617007103:/lp group vip permission set essentials.kits.vip true /lp group svip permission set essentials.kits.svip true /lp group sponsor permission set essentials.kits.sponsor true
+1793617119954:lp creategroup vip
+1793617125821:lp group vip parent add default
+1793617130223:lp group vip setweight 10
+1793617136520:lp group vip meta setprefix 100 "&6[VIP] &r"
+1793617143191:lp group vip permission set essentials.kit true
+1793617148872:lp group vip permission set essentials.kits.vip true
+1793617154789:lp creategroup svip
+1793617161475:lp group svip parent add vip
+1793617167108:lp group svip setweight 20
+1793617171733:lp group svip meta setprefix 200 "&b[SVIP] &r"
+1793617177240:lp group svip permission set essentials.kits.svip true
+1793617185178:lp user Kozakovv parent add vip
+1793617750069:stop
+1793617926823:lp group default permission set essentials.balance true
+1793617933368:lp group default permission set essentials.pay true
+1793617977151:lp group vip parent add default
+1793617983336:lp group svip parent add vip
+1793618000827:eco give Kozakovv 1000
+1793618170354:deop Kozakovv
+1793618234127:lp user Kozakovv parent set default
+1793618496140:op Kozakovv
+1793620260707:kill Kozakovv
+1793629905962:lp group default permission set essentials.tpa true
+1793629926111:lp group default permission set essentials.tpaccept true
+1793629937380:lp group default permission set essentials.tpdeny true
+1793629950865:lp group default permission set essentials.tpacancel true
+1793630018601:Say juz dziala tpa jak cos
+1793630023085:say siema
+1793630030665:say juz dziala tla jak cos
+1793630036385:say tpa
+1793630061243:say pewnie ale to pod wieczor na 99%
+1793972441103:stop
+1793976318790:tebex secret b2c7f743970af67f0d187456c0a4f486ae92d985
+1793976328583:tebex info
+1794304237682:version
+1794304359858:stop
+1794334358850:essentials:eco give Kozakovv 10000
+1794334462972:lp group vip permission set essentials.fly true
+1794334470505:lp group vip permission set essentials.kit true
+1794334475735:lp group vip permission set essentials.kits.vip true
+1794334480267:lp group vip permission set protectionstones.limit.5 true
+1794334485322:lp group svip permission set essentials.fly true
+1794334489254:lp group svip permission set essentials.kit true
+1794334499079:lp group svip permission set essentials.kits.vip true
+1794334511920:lp group svip permission set essentials.kits.svip true
+1794334516407:lp group svip permission set protectionstones.limit.8 true
+1794334523736:lp group sponsor permission set essentials.setwarp true
+1794334549149:lp creategroup sponsor
+1794334551318:lp group sponsor permission set essentials.setwarp true
+1794334559663:lp group sponsor permission set essentials.kit true
+1794334564873:lp group sponsor permission set essentials.kits.vip true
+1794334568800:lp group sponsor permission set essentials.kits.svip true
+1794334574368:lp group sponsor permission set essentials.kits.sponsor true
+1794334579705:lp group sponsor permission set protectionstones.limit.12 true
+1794334592120:lp group sponsor permission set essentials.fly true
+1794335077550:stop
+1794508376911:version
+1794510401264:lp group vip meta setprefix 100 "&e[vip] &r"
+1794510419789:lp group vip meta setprefix 100 "&e[VIP] &r"
+1794510432254:lp group svip meta setprefix 200 "&9[SVIP] &r"
+1794510445076:lp group sponsor meta setprefix 300 "&5[SPONSOR] &r"
+1794510485329:lp user Kozakovv parent set vip
+1794510500261:lp user Kozakovv parent set svip
+1794510511189:stop
+1794512702389:/lp group default permission set auctionhouse.ah true
+1794512707614:/lp group vip permission set auctionhouse.ah true
+1794512713739:/lp group svip permission set auctionhouse.ah true
+1794512719174:/lp group sponsor permission set auctionhouse.ah true
+1794855322361:stop
+1794856032010:kit sponsor Kozakovv
+1795044486661:stop
+1795117199551:balance Kozakovv 0
+1795117225178:eco set Kozakovv 0
+1795117236372:exp set Kozakovv 0
+1795117253541:Deop Kozakovv
+1795117262030:deop Kozakovv
+1795119932930:stop
+1795120692791:op Kozakovv
+1795296667850:deop Kozakovv
+1795297931366:op Kozakovv
+1795297947320:deop Kozakovv
+1795475065021:op Kozakovv
+1795475222624:lp group vip parent add default
+1795475256945:/lp group default permission set protectionstones.home true
+1795475263143:/lp group default permission set protectionstones.sethome true
+1795475269559:/lp group default permission set protectionstones.name true
+1795475278328:/lp group default permission set protectionstones.members true
+1795475282646:/lp group default permission set protectionstones.info true
+1795475287621:/lp group default permission set protectionstones.view true
+1795475297426:deop Kozakovv
+1795987275232:op Kozakovv
+1797766328112:stop
+1797956018373:version
+1797956105774:version Essentials
+1797960745726:stop

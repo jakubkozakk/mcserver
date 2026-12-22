@@ -1,0 +1,3 @@
+endpoint: "https://pl-mountain.pl/update-ranking.php"
+token: "6d2cc6749990ec44a1b0916716f443cfebb3f69b123973ff70938b5146730305"
+interval-seconds: 120

@@ -1,0 +1,128 @@
+pages:
+  page1:
+    items:
+      cookie:
+        material: COOKIE
+        buy: 80
+        sell: 8
+        stack-size: 16
+      bread:
+        material: BREAD
+        buy: 480
+        sell: 64
+        stack-size: 16
+      baked_potato:
+        material: BAKED_POTATO
+        buy: 240
+        sell: 32
+        stack-size: 16
+      cooked_beef:
+        material: COOKED_BEEF
+        buy: 200
+        sell: 24
+        stack-size: 8
+      cooked_mutton:
+        material: COOKED_MUTTON
+        buy: 160
+        sell: 20
+        stack-size: 8
+      cooked_porkchop:
+        material: COOKED_PORKCHOP
+        buy: 200
+        sell: 24
+        stack-size: 8
+      cooked_chicken:
+        material: COOKED_CHICKEN
+        buy: 160
+        sell: 20
+        stack-size: 8
+      cooked_cod:
+        material: COOKED_COD
+        buy: 120
+        sell: 16
+        stack-size: 8
+      cooked_salmon:
+        material: COOKED_SALMON
+        buy: 160
+        sell: 20
+        stack-size: 8
+      cooked_rabbit:
+        material: COOKED_RABBIT
+        buy: 100
+        sell: 12
+        stack-size: 4
+      apple:
+        material: APPLE
+        buy: 80
+        sell: 12
+        stack-size: 4
+      pumpkin_pie:
+        material: PUMPKIN_PIE
+        buy: 160
+        sell: 16
+        stack-size: 4
+      golden_carrot:
+        material: GOLDEN_CARROT
+        buy: 360
+        sell: 20
+        stack-size: 4
+      golden_apple:
+        material: GOLDEN_APPLE
+        buy: 750
+        sell: 40
+      glistering_melon_slice:
+        material: GLISTERING_MELON_SLICE
+        buy: 80
+        sell: 4
+      honey_bottle:
+        material: HONEY_BOTTLE
+        buy: 30
+        sell: 3
+      beef:
+        material: BEEF
+        buy: 15
+        sell: 2
+      mutton:
+        material: MUTTON
+        buy: 12
+        sell: 2
+      chicken:
+        material: CHICKEN
+        buy: 12
+        sell: 2
+      porkchop:
+        material: PORKCHOP
+        buy: 15
+        sell: 2
+      rabbit:
+        material: RABBIT
+        buy: 15
+        sell: 2
+      cod:
+        material: COD
+        buy: 10
+        sell: 2
+      salmon:
+        material: SALMON
+        buy: 12
+        sell: 2
+      melon_slice:
+        material: MELON_SLICE
+        buy: 3
+        sell: 0.25
+      beetroot_soup:
+        material: BEETROOT_SOUP
+        buy: 70
+        sell: 10
+      mushroom_stew:
+        material: MUSHROOM_STEW
+        buy: 30
+        sell: 3
+      rabbit_stew:
+        material: RABBIT_STEW
+        buy: 100
+        sell: 10
+      cake:
+        material: CAKE
+        buy: 200
+        sell: 20

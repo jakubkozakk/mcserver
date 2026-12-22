@@ -1,0 +1,96 @@
+pages:
+  page1:
+    items:
+      wooden_sword:
+        material: WOODEN_SWORD
+        buy: 30
+        sell: -1
+      stone_sword:
+        material: STONE_SWORD
+        buy: 50
+        sell: -1
+      copper_sword:
+        material: COPPER_SWORD
+        buy: 150
+        sell: -1
+      iron_sword:
+        material: IRON_SWORD
+        buy: 300
+        sell: -1
+      golden_sword:
+        material: GOLDEN_SWORD
+        buy: 400
+        sell: -1
+      diamond_sword:
+        material: DIAMOND_SWORD
+        buy: 900
+        sell: -1
+      netherite_sword:
+        material: NETHERITE_SWORD
+        buy: 8000
+        sell: -1
+      wooden_spear:
+        material: WOODEN_SPEAR
+        buy: 30
+        sell: -1
+      stone_spear:
+        material: STONE_SPEAR
+        buy: 50
+        sell: -1
+      copper_spear:
+        material: COPPER_SPEAR
+        buy: 150
+        sell: -1
+      iron_spear:
+        material: IRON_SPEAR
+        buy: 300
+        sell: -1
+      golden_spear:
+        material: GOLDEN_SPEAR
+        buy: 400
+        sell: -1
+      diamond_spear:
+        material: DIAMOND_SPEAR
+        buy: 900
+        sell: -1
+      netherite_spear:
+        material: NETHERITE_SPEAR
+        buy: 8000
+        sell: -1
+      arrow:
+        material: ARROW
+        buy: 80
+        sell: -1
+        stack-size: 16
+        slot: 38
+      spectral_arrow:
+        material: SPECTRAL_ARROW
+        buy: 160
+        sell: -1
+        stack-size: 8
+        slot: 39
+      bow:
+        material: BOW
+        buy: 250
+        sell: -1
+        slot: 40
+      crossbow:
+        material: CROSSBOW
+        buy: 450
+        sell: -1
+        slot: 41
+      mace:
+        material: MACE
+        buy: 30000
+        sell: -1
+        slot: 42
+      trident:
+        material: TRIDENT
+        buy: 6000
+        sell: -1
+        slot: 43
+      shield:
+        material: SHIELD
+        buy: 200
+        sell: -1
+        slot: 44

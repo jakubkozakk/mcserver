@@ -1,0 +1,39 @@
+teleportenabled: true
+teleportauto: false
+godmode: false
+flymode: false
+muted: false
+jailed: false
+ip-address: 109.241.92.210
+afk: false
+socialspy: false
+npc: false
+powertoolsenabled: true
+accepting-pay: true
+baltop-exempt: false
+timestamps:
+  lastteleport: 0
+  lastheal: 0
+  mute: 0
+  jail: 0
+  onlinejail: 0
+  logout: 1793499998982
+  login: 1793499992194
+money: '0'
+last-account-name: xiaojibazhanshi
+lastlocation:
+  world: 6166e30c-89f0-4a18-88e3-1e23e6d970b8
+  world-name: world
+  x: 176.5
+  y: 63.0
+  z: -55.5
+  yaw: 0.0
+  pitch: 0.0
+logoutlocation:
+  world: 6166e30c-89f0-4a18-88e3-1e23e6d970b8
+  world-name: world
+  x: 562.6836571391677
+  y: 111.0
+  z: 5.492621327164431
+  yaw: -111.37813568115234
+  pitch: 11.253242492675781

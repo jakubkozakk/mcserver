@@ -1,0 +1,43 @@
+{
+  "stats": {
+    "minecraft:mined": {
+      "minecraft:tall_grass": 1,
+      "minecraft:tall_seagrass": 1,
+      "minecraft:seagrass": 1,
+      "minecraft:sugar_cane": 2
+    },
+    "minecraft:dropped": {
+      "minecraft:stone_axe": 1
+    },
+    "minecraft:custom": {
+      "minecraft:time_since_rest": 7090,
+      "minecraft:walk_one_cm": 12808,
+      "minecraft:leave_game": 1,
+      "minecraft:walk_under_water_one_cm": 1593,
+      "minecraft:damage_taken": 75,
+      "minecraft:play_time": 7090,
+      "minecraft:jump": 167,
+      "minecraft:time_since_death": 7090,
+      "minecraft:drop": 1,
+      "minecraft:sprint_one_cm": 21747,
+      "minecraft:fall_one_cm": 7301,
+      "minecraft:swim_one_cm": 9318,
+      "minecraft:total_world_time": 7090,
+      "minecraft:fly_one_cm": 46215,
+      "minecraft:walk_on_water_one_cm": 261,
+      "minecraft:sneak_time": 32
+    },
+    "minecraft:picked_up": {
+      "minecraft:string": 2,
+      "minecraft:sugar_cane": 1
+    },
+    "minecraft:used": {
+      "minecraft:stone_axe": 1,
+      "minecraft:leather_boots": 1,
+      "minecraft:leather_chestplate": 1,
+      "minecraft:leather_leggings": 1,
+      "minecraft:leather_helmet": 1
+    }
+  },
+  "DataVersion": 5023
+}

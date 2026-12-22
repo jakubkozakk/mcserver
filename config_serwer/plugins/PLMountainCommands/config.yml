@@ -1,0 +1,48 @@
+links:
+  strona: 'https://pl-mountain.pl'
+  discord: 'https://discord.gg/5W3QbU96p'
+  sklep: ''
+
+# Podglądy nie przyznają przedmiotów ani uprawnień do rang.
+# Po zmianie konfiguracji uruchom ponownie serwer.
+kits:
+  vip:
+    title: 'Podgląd zestawu VIP'
+    items: 
+      - diamondhelmet 1 protection:4 unbreaking:3 thorns:2
+      - diamondchestplate 1 protection:4 unbreaking:3 thorns:2
+      - diamondleggings 1 protection:4 unbreaking:3 thorns:2
+      - diamondboots 1 protection:4 unbreaking:3 thorns:2
+      - diamondpickaxe 1 efficiency:4 fortune:3 unbreaking:3
+      - diamondaxe 1 efficiency:4 fortune:3 unbreaking:3
+      - diamondshovel 1 efficiency:4 unbreaking:3
+      - diamondsword 1 sharpness:4 unbreaking:3 fireaspect:2 looting:3
+      - cookedbeef 64
+      - goldenapple 16
+
+  svip:
+    title: 'Podgląd zestawu SVIP'
+    items:
+      - diamondhelmet 1 protection:5 unbreaking:3 thorns:2
+      - diamondchestplate 1 protection:5 unbreaking:3 thorns:2
+      - diamondleggings 1 protection:5 unbreaking:3 thorns:2
+      - diamondboots 1 protection:5 unbreaking:3 thorns:2
+      - diamondpickaxe 1 efficiency:6 fortune:3 unbreaking:3
+      - diamondaxe 1 efficiency:6 fortune:3 unbreaking:3
+      - diamondshovel 1 efficiency:5 unbreaking:3
+      - diamondsword 1 sharpness:6 unbreaking:3 fireaspect:2 looting:4
+      - cookedbeef 64
+      - goldenapple 32
+      - diamond 16
+
+  sponsor:
+    title: 'Podgląd zestawu SPONSOR'
+    items:
+      - netheritehelmet 1 protection:10 unbreaking:5 thorns:5
+      - netheritechestplate 1 protection:10 unbreaking:5 thorns:5
+      - netheriteleggings 1 protection:10 unbreaking:5 thorns:5
+      - netheriteboots 1 protection:10 unbreaking:5 thorns:5
+      - netheritepickaxe 1 efficiency:10 fortune:7 unbreaking:5
+      - netheriteaxe 1 efficiency:10 fortune:5 unbreaking:5 sharpness:10
+      - netheritesword 1 sharpness:10 fireaspect:3 looting:5 unbreaking:5
+      - goldenapple 64

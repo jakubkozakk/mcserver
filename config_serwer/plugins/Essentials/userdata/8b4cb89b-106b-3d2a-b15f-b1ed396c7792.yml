@@ -1,0 +1,39 @@
+teleportenabled: true
+teleportauto: false
+godmode: false
+flymode: false
+muted: false
+jailed: false
+ip-address: 91.192.199.103
+afk: false
+socialspy: false
+npc: false
+powertoolsenabled: true
+accepting-pay: true
+baltop-exempt: false
+timestamps:
+  lastteleport: 0
+  lastheal: 0
+  mute: 0
+  jail: 0
+  onlinejail: 0
+  logout: 1794769713307
+  login: 1794769504550
+money: '0'
+last-account-name: Adrianos27
+lastlocation:
+  world: 6166e30c-89f0-4a18-88e3-1e23e6d970b8
+  world-name: world
+  x: 593.00764847495
+  y: 91.0
+  z: -23.871586159376974
+  yaw: -122.54962158203125
+  pitch: 36.44996643066406
+logoutlocation:
+  world: 6166e30c-89f0-4a18-88e3-1e23e6d970b8
+  world-name: world
+  x: 34.25718891530516
+  y: 62.0
+  z: 696.455676526917
+  yaw: 35.550567626953125
+  pitch: 39.59999084472656

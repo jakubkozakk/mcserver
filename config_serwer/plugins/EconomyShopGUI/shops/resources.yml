@@ -1,0 +1,179 @@
+pages:
+  page1:
+    gui-rows: 5
+    items:
+      copper_block:
+        material: COPPER_BLOCK
+        buy: 180
+        sell: 9
+      redstone_block:
+        material: REDSTONE_BLOCK
+        buy: 135
+        sell: 9
+      iron_block:
+        material: IRON_BLOCK
+        buy: 450
+        sell: 27
+      gold_block:
+        material: GOLD_BLOCK
+        buy: 720
+        sell: 45
+      diamond_block:
+        material: DIAMOND_BLOCK
+        buy: 2250
+        sell: 135
+      emerald_block:
+        material: EMERALD_BLOCK
+        buy: 1800
+        sell: 90
+      netherite_block:
+        material: NETHERITE_BLOCK
+        buy: 54000
+        sell: 2700
+      copper_ingot:
+        material: COPPER_INGOT
+        buy: 180
+        sell: 9
+        stack-size: 9
+      redstone:
+        material: REDSTONE
+        buy: 135
+        sell: 9
+        stack-size: 9
+      iron_ingot:
+        material: IRON_INGOT
+        buy: 450
+        sell: 27
+        stack-size: 9
+      gold_ingot:
+        material: GOLD_INGOT
+        buy: 720
+        sell: 45
+        stack-size: 9
+      diamond:
+        material: DIAMOND
+        buy: 2250
+        sell: 135
+        stack-size: 9
+      emerald:
+        material: EMERALD
+        buy: 1800
+        sell: 90
+        stack-size: 9
+      netherite_ingot:
+        material: NETHERITE_INGOT
+        buy: 54000
+        sell: 2700
+        stack-size: 9
+      copper_ore:
+        material: COPPER_ORE
+        buy: 150
+        sell: -1
+      redstone_ore:
+        material: REDSTONE_ORE
+        buy: 120
+        sell: -1
+      iron_ore:
+        material: IRON_ORE
+        buy: 120
+        sell: -1
+      gold_ore:
+        material: GOLD_ORE
+        buy: 200
+        sell: -1
+      diamond_ore:
+        material: DIAMOND_ORE
+        buy: 1500
+        sell: -1
+      emerald_ore:
+        material: EMERALD_ORE
+        buy: 1200
+        sell: -1
+      ancient_debris:
+        material: ANCIENT_DEBRIS
+        buy: 1500
+        sell: 75
+
+  page2:
+    gui-rows: 5
+    items:
+      quartz_block:
+        material: QUARTZ_BLOCK
+        buy: 100
+        sell: 8
+        slot: 11
+      coal_block:
+        material: COAL_BLOCK
+        buy: 135
+        sell: 18
+        slot: 12
+      lapis_block:
+        material: LAPIS_BLOCK
+        buy: 180
+        sell: 18
+        slot: 13
+      amethyst_cluster:
+        material: AMETHYST_CLUSTER
+        buy: 80
+        sell: 4
+        slot: 14
+      resin_block:
+        material: RESIN_BLOCK
+        buy: 90
+        sell: 9
+        slot: 15
+      quartz:
+        material: QUARTZ
+        buy: 225
+        sell: 18
+        stack-size: 9
+        slot: 20
+      coal:
+        material: COAL
+        buy: 135
+        sell: 18
+        stack-size: 9
+        slot: 21
+      lapis_lazuli:
+        material: LAPIS_LAZULI
+        buy: 180
+        sell: 18
+        stack-size: 9
+        slot: 22
+      amethyst_shard:
+        material: AMETHYST_SHARD
+        buy: 135
+        sell: 9
+        stack-size: 9
+        slot: 23
+      resin_brick:
+        material: RESIN_BRICK
+        buy: 108
+        sell: 9
+        stack-size: 9
+        slot: 24
+      nether_quartz_ore:
+        material: NETHER_QUARTZ_ORE
+        buy: 150
+        sell: -1
+        slot: 29
+      coal_ore:
+        material: COAL_ORE
+        buy: 80
+        sell: 3
+        slot: 30
+      lapis_ore:
+        material: LAPIS_ORE
+        buy: 200
+        sell: -1
+        slot: 31
+      amethyst_block:
+        material: AMETHYST_BLOCK
+        buy: 60
+        sell: 4
+        slot: 32
+      resin_clump:
+        material: RESIN_CLUMP
+        buy: 10
+        sell: 1
+        slot: 33

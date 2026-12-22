@@ -1,0 +1,3 @@
+2026-10-20 22:19:33 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLDataException: Value too long for column "ACTION CHARACTER VARYING(300)": "'permission set protectionstones.destroy true server=protectionstones.members se... (314)"; SQL statement:
+INSERT INTO `luckperms_actions` (time, actor_uuid, actor_name, type, acted_uuid, acted_name, action) VALUES(?, ?, ?, ?, ?, ?, ?) [22001-214]

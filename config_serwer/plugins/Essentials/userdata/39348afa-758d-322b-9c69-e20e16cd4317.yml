@@ -1,0 +1,48 @@
+teleportenabled: true
+teleportauto: false
+godmode: false
+flymode: false
+muted: false
+jailed: false
+ip-address: 188.146.172.37
+afk: false
+socialspy: false
+npc: false
+powertoolsenabled: true
+accepting-pay: true
+baltop-exempt: false
+timestamps:
+  lastteleport: 1793647445245
+  lastheal: 0
+  mute: 0
+  jail: 0
+  onlinejail: 0
+  logout: 1793647842916
+  login: 1793647407278
+money: '23.26'
+last-account-name: merfiQ_YT
+lastlocation:
+  world: 6166e30c-89f0-4a18-88e3-1e23e6d970b8
+  world-name: world
+  x: -1080.29253204131
+  y: 0.0
+  z: -50.213386654178926
+  yaw: -68.40234375
+  pitch: -53.70002746582031
+logoutlocation:
+  world: 6166e30c-89f0-4a18-88e3-1e23e6d970b8
+  world-name: world
+  x: -1052.2343534031495
+  y: 64.0
+  z: -24.221079779674472
+  yaw: -9.4466552734375
+  pitch: 11.54996395111084
+homes:
+  home:
+    world: 6166e30c-89f0-4a18-88e3-1e23e6d970b8
+    world-name: world
+    x: -1069.7170927663349
+    y: 0.0
+    z: -59.61899095488773
+    yaw: -119.54791259765625
+    pitch: 11.24996280670166

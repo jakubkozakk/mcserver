@@ -1,0 +1,54 @@
+# EssentialsX kit configuration.
+# If you don't have any kits defined in this file, the plugin will try to copy them from the config.yml
+
+# Note: All items MUST be followed by a quantity!
+# All kit names should be lower case, and will be treated as lower in permissions/costs.
+# Syntax: - name[:durability] amount [enchantment:level]... [itemmeta:value]...
+# For Item Meta information visit http://wiki.ess3.net/wiki/Item_Meta
+# To make the kit execute a command, add /<command> to the items list. Use {USERNAME} to specify the player receiving the kit.
+# {PLAYER} will show the player's displayname instead of username.
+# 'delay' refers to the cooldown between how often you can use each kit, measured in seconds.
+# Set delay to -1 for a one time kit.
+#
+# In addition, you can also organize your kits into separate files under the `kits` subdirectory.
+# Essentials will treat all .yml files in the `kits` subdirectory as kits files, and will add any kits from those files along with the kits in `kits.yml`.
+# Any file in the `kits` subdirectory must be formatted in the same way as this file. This allows you to define multiple kits in each file.
+# For more information, visit http://wiki.ess3.net/wiki/Kits
+kits:
+  vip:
+    delay: 86400
+    items:
+      - diamondhelmet 1
+      - diamondchestplate 1
+      - diamondleggings 1
+      - diamondboots 1
+      - diamondpickaxe 1 efficiency:4 fortune:3 unbreaking:3
+      - diamondaxe 1
+      - diamondshovel 1
+      - diamondsword 1
+      - cookedbeef 64
+
+  svip:
+    delay: 86400
+    items:
+      - diamondhelmet 1 protection:3 unbreaking:3 thorns:2
+      - diamondchestplate 1 protection:3 unbreaking:3 thorns:2
+      - diamondleggings 1 protection:3 unbreaking:3 thorns:2
+      - diamondboots 1 protection:3 unbreaking:3 thorns:2
+      - diamondpickaxe 1 efficiency:5 fortune:3 unbreaking:3
+      - diamondaxe 1 efficiency:4 fortune:3 unbreaking:3
+      - diamondshovel 1 efficiency:4 unbreaking:3
+      - netheritesword 1 sharpness:5 unbreaking:3 fireaspect:2 looting:3
+      - cookedbeef 64
+      - goldenapple 16
+
+  sponsor:
+    delay: 86400
+    items:
+      - netheritehelmet 1 protection:5 unbreaking:3 thorns:3
+      - netheritechestplate 1 protection:5 unbreaking:3 thorns:3
+      - netheriteleggings 1 protection:5 unbreaking:3 thorns:3
+      - netheriteboots 1 protection:5 unbreaking:3 thorns:3
+      - netheritepickaxe 1 efficiency:7 fortune:3 unbreaking:5
+      - netheriteaxe 1 efficiency:5 fortune:3 unbreaking:3
+      -netheritesword 1 sharpness:10 fireaspect:2 looting:5 unbreaking:5

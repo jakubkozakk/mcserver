@@ -1,0 +1,4 @@
+on pressure plate:
+    if type of event-block is stone pressure plate:
+        if block below event-block is emerald block:
+            execute console command "rtp player %name of player% world"
